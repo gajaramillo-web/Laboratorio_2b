@@ -82,3 +82,4 @@ respuesta = input("¿Desea escanear nuevamente? (s/n): ").strip().lower()
 # 8. Mensaje de despedida al usuario
 print("Gracias por utilizar el escaneador de puertos Ecotec. ¡Hasta la proxima!")
 input("presione enter para cerrar")
+
