@@ -1,0 +1,16 @@
+dist/escaner_ecotec.exe
+build/escaner_ecotec/Analysis-00.toc
+build/escaner_ecotec/base_library.zip
+build/escaner_ecotec/escaner_ecotec.pkg
+build/escaner_ecotec/EXE-00.toc
+build/escaner_ecotec/localpycs/pyimod01_archive.pyc
+build/escaner_ecotec/localpycs/pyimod02_importers.pyc
+build/escaner_ecotec/localpycs/pyimod03_ctypes.pyc
+build/escaner_ecotec/localpycs/pyimod04_pywin32.pyc
+build/escaner_ecotec/localpycs/struct.pyc
+build/escaner_ecotec/PKG-00.toc
+build/escaner_ecotec/PYZ-00.pyz
+build/escaner_ecotec/PYZ-00.toc
+build/escaner_ecotec/warn-escaner_ecotec.txt
+build/escaner_ecotec/xref-escaner_ecotec.html
+*.spec
